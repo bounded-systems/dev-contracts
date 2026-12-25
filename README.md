@@ -123,30 +123,7 @@ ruby = "..."
 The repository provides several predefined tasks, run using
 `mise run <task_name>`, designed to interact with the development contract:
 
-- `mise run contracts-validate-structure`: Validate the repository structure
-  against `contracts.toml`.
-- `mise run contracts-add-untracked`: Add untracked files/directories to
-  `contracts.toml`.
-- `mise run contracts-generate-structure`: Create missing files/directories
-  defined in `contracts.toml`.
-- `mise run contracts-prune-structure`: Remove non-existent entries from
-  `contracts.toml`.
-- `mise run contracts-sort-structure`: Sort the `[structure]` section in
-  `contracts.toml`.
-- `mise run contracts-clean`: Prune, generate, and sort the `contracts.toml`
-  structure.
-- `mise run contracts-delete-empty-dirs`: Remove empty directories defined in
-  `contracts.toml` (if disallowed).
-- `mise run generate-gitignore`: Generate `.gitignore` based on
-  `contracts.toml`.
-- `mise run transform-apply`: Apply transformations defined by rules,
-  potentially using `contracts.toml` data.
-- `mise run generate-readme`: Generate this `README.md` (potentially using data
-  derived from `contracts.toml`).
 - `mise run deno-test`: Run tests for the contract tools.
-- `mise run sync-trunk-versions`: (Example Extractor) Sync linter versions from
-  `.trunk/trunk.yaml` into `mise.toml` (could eventually sync _to_
-  `contracts.toml`).
 - _(Other tasks for setup, cloning, specific tool interactions)_
 
 ## Project Structure
